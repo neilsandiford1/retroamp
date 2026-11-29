@@ -31,7 +31,14 @@ Spotify desktop app is playing through Windows' own media controls.
   Windows media controls)
 - Python 3.12+ to run from source or build the exe
 
-## Getting started
+## Download
+
+Grab `RetroAmp.exe` from the [latest release](https://github.com/neilsandiford1/retroamp/releases/latest).
+It's a single file with nothing to install. On first run it asks you to choose a classic `.wsz` skin,
+because none are included. Windows SmartScreen may warn about an unrecognised app, because the exe
+isn't code-signed.
+
+## Run from source
 
 ```powershell
 git clone https://github.com/neilsandiford1/retroamp.git
@@ -52,7 +59,8 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 ```
 
 This creates `RetroAmp.exe`, a single file with no console window. The skins in `skins\` are bundled
-into it, and its icon is made from the first skin's logo.
+into it, and its icon is made from the first skin's logo. With no skins present it uses RetroAmp's
+own icon instead. That's how the release build is made.
 
 ## Using it
 
