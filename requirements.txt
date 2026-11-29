@@ -1,0 +1,13 @@
+pillow==13.0.0
+numpy==2.5.5
+PyAudioWPatch==0.2.12.9
+pycaw==20260927
+comtypes==1.5.0
+winrt-runtime==4.2.1
+winrt-Windows.Foundation==4!10.0.28000.2957
+winrt-Windows.Foundation.Collections==4!10.0.28000.2957
+winrt-Windows.Media==4!10.0.28000.2957
+winrt-Windows.Media.Control==4!10.0.28000.2957
+winrt-Windows.Storage.Streams==4!10.0.28000.2957
+# build only
+pyinstaller==6.22.3

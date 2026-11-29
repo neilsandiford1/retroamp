@@ -1,0 +1,12 @@
+# Python / build output
+.venv/
+__pycache__/
+build/
+dist/
+*.spec
+RetroAmp.exe
+
+# Skins and anything made from them are third-party artwork - bring your own
+skins/*
+!skins/README.md
+icon.ico
